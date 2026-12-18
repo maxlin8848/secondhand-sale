@@ -49,7 +49,13 @@
   document.getElementById('site-summary').textContent =
     s.count + ' 件 · 售价合计 ' + money(s.total_price) +
     ' · 参考原价合计约 ' + money(Math.round(s.total_orig));
-  document.getElementById('site-note').textContent = data.note;
+  var noteEl = document.getElementById('site-note');
+  if (data.note) {
+    noteEl.textContent = data.note;
+  } else {
+    noteEl.hidden = true;
+    document.querySelector('.site-footer').hidden = true;
+  }
 
   // ---------- 分类 chip ----------
 
