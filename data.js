@@ -1,0 +1,334 @@
+// 由 items.json 原样生成，请勿手改；修改 items.json 后按 README 重新生成。
+window.SALE_DATA = {
+  "title": "二手好物出售",
+  "location": "Champaign, IL",
+  "pickup": "仅限自提",
+  "updated": "2026-12-18",
+  "summary": {
+    "count": 18,
+    "total_price": 3385,
+    "total_orig": 8226.87
+  },
+  "note": "原价为官方或主流零售渠道参考价（2026-12 查询），非购买凭证金额；“使用时长”仅在有记录的商品上标注。",
+  "items": [
+    {
+      "id": 1,
+      "name_zh": "傲风 AutoFull M6 人体工学电竞椅",
+      "short": "AutoFull M6 电竞椅",
+      "price": 200,
+      "orig": 599.99,
+      "orig_note": "官方 M6 Ultra 参考价",
+      "condition": "很新，皮面无破损，功能完好",
+      "usage": "",
+      "desc": "座椅通风/加热/按摩三档（附电源线），侧面旋钮机械腰托，可伸缩脚托，大角度后仰，打孔透气皮质，头枕及可调扶手",
+      "photos": [
+        "01-chair-1.jpg",
+        "01-chair-2.jpg",
+        "01-chair-3.jpg",
+        "01-chair-4.jpg",
+        "01-chair-5.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/2964917350550001",
+      "cat": "家具",
+      "orig_display": "$599.99"
+    },
+    {
+      "id": 2,
+      "name_zh": "Dyson V8 Cyclone 无绳吸尘器 + 吸车套件",
+      "short": "Dyson V8 Cyclone 吸尘器",
+      "price": 200,
+      "orig": 449.99,
+      "orig_note": "Dyson 官方原价",
+      "condition": "全新未拆封",
+      "usage": "",
+      "desc": "60 分钟续航，Motorbar 吸头防缠绕，吸车套件含迷你软毛刷、软管、顽固污渍刷",
+      "photos": [
+        "02-dyson-v8.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/1635215627920224",
+      "cat": "家电",
+      "orig_display": "$449.99"
+    },
+    {
+      "id": 3,
+      "name_zh": "Panasonic NN-SN744S Inverter 微波炉 1250W",
+      "short": "Panasonic 微波炉",
+      "price": 30,
+      "orig": 169.0,
+      "orig_note": "零售参考价",
+      "condition": "二手，功能正常",
+      "usage": "约 1 年",
+      "desc": "Genius Sensor 变频微波炉，不锈钢",
+      "photos": [
+        "03-microwave.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/1520009153373958",
+      "cat": "家电",
+      "orig_display": "$169.00"
+    },
+    {
+      "id": 4,
+      "name_zh": "冷萃咖啡壶 64oz",
+      "short": "64oz 冷萃咖啡壶",
+      "price": 5,
+      "orig": 19.99,
+      "orig_note": "同款参考价",
+      "condition": "使用 3 个月",
+      "usage": "3 个月",
+      "desc": "玻璃壶身 + 不锈钢滤网",
+      "photos": [
+        "04-cold-brew.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/1195141226810609",
+      "cat": "厨房",
+      "orig_display": "$19.99"
+    },
+    {
+      "id": 5,
+      "name_zh": "泰摩小旋风 Timemore Whirl 01S 便携电动磨豆机",
+      "short": "Timemore Whirl 01S 磨豆机",
+      "price": 50,
+      "orig": 169.0,
+      "orig_note": "Timemore 官网",
+      "condition": "使用 3 个月，近全新",
+      "usage": "3 个月",
+      "desc": "S2C-042-EI 刀盘，15g 约 30 秒，0.025mm 精度调节（意式到法压），旋转豆仓，自动反转 + RIS 阻力感应保护",
+      "photos": [
+        "05-grinder.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/1220312070525335",
+      "cat": "厨房",
+      "orig_display": "$169.00"
+    },
+    {
+      "id": 6,
+      "name_zh": "WOB Rainy75 机械键盘（顶配冰晶背板）",
+      "short": "WOB Rainy75 键盘",
+      "price": 30,
+      "orig": 159.99,
+      "orig_note": "WOB 官网 Pro 顶配",
+      "condition": "近全新，带原盒",
+      "usage": "",
+      "desc": "75% 配列，铝坨坨，Gasket 结构，三模连接（蓝牙/2.4G/有线）",
+      "photos": [
+        "06-keyboard-1.jpg",
+        "06-keyboard-2.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/3299525173573920",
+      "cat": "外设",
+      "orig_display": "$159.99"
+    },
+    {
+      "id": 7,
+      "name_zh": "ADAM Audio T8V 录音室监听音箱（一对）",
+      "short": "ADAM Audio T8V 一对",
+      "price": 400,
+      "orig": 719.98,
+      "orig_note": "官方单只 $359.99 × 2",
+      "condition": "近全新",
+      "usage": "",
+      "desc": "8 英寸低音 + U-ART 铝带高音，适合混音、制作、吉他",
+      "photos": [
+        "07-adam-t8v.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/2941290489584167",
+      "cat": "音频",
+      "orig_display": "$719.98"
+    },
+    {
+      "id": 8,
+      "name_zh": "Audient EVO 4 声卡",
+      "short": "Audient EVO 4 声卡",
+      "price": 80,
+      "orig": 179.0,
+      "orig_note": "Sweetwater",
+      "condition": "近全新",
+      "usage": "",
+      "desc": "2 进 2 出，Smartgain 自动电平，Loopback 直播，适合吉他和人声",
+      "photos": [
+        "08-evo4.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/2395450111217944",
+      "cat": "音频",
+      "orig_display": "$179.00"
+    },
+    {
+      "id": 9,
+      "name_zh": "LG G5 55\" OLED 电视",
+      "short": "LG G5 55\" OLED",
+      "price": 800,
+      "orig": 2499.0,
+      "orig_note": "2025 发售价",
+      "condition": "无烧屏、无磕碰、无维修",
+      "usage": "3,000+ 小时",
+      "desc": "4K 165Hz，游戏电影都适合",
+      "photos": [
+        "09-lg-g5.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/1723484595787369",
+      "cat": "影音",
+      "orig_display": "$2,499.00"
+    },
+    {
+      "id": 10,
+      "name_zh": "拜亚动力 Beyerdynamic M 90 PRO X 麦克风 + 机械臂",
+      "short": "Beyerdynamic M 90 PRO X 麦克风",
+      "price": 100,
+      "orig": 249.0,
+      "orig_note": "官方零售价（含机械臂）",
+      "condition": "近全新",
+      "usage": "",
+      "desc": "电容麦克风，含防震架和机械臂，适合人声、直播、录音",
+      "photos": [
+        "10-mic.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/1861240801661502",
+      "cat": "音频",
+      "orig_display": "$249.00"
+    },
+    {
+      "id": 11,
+      "name_zh": "Lenovo Yoga 7 2-in-1 14\" OLED 触屏笔记本",
+      "short": "Lenovo Yoga 7 2-in-1",
+      "price": 500,
+      "orig": 1049.99,
+      "orig_note": "Lenovo 官方",
+      "condition": "完美",
+      "usage": "",
+      "desc": "AMD Ryzen AI 7 350 / Radeon 860M，14\" WUXGA OLED 触屏支持手写笔，16GB 内存，1TB SSD，Wi-Fi 7，5MP IR 摄像头，指纹识别，Windows 11 Home",
+      "photos": [
+        "11-yoga-1.jpg",
+        "11-yoga-2.jpg",
+        "11-yoga-3.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/1716264866829749",
+      "cat": "电脑",
+      "orig_display": "$1,049.99"
+    },
+    {
+      "id": 12,
+      "name_zh": "十全 TeamGroup T-Force Vulcan 32GB DDR5 6000MHz 内存（黑色无光）",
+      "short": "T-Force Vulcan 32GB DDR5",
+      "price": 350,
+      "orig": 629.99,
+      "orig_note": "当前零售参考价",
+      "condition": "近全新（拆机）",
+      "usage": "",
+      "desc": "拆机配件，首张为商品图，第二张为整机实拍",
+      "photos": [
+        "12-ram.jpg",
+        "12-16-pc-build.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/1715245980124153",
+      "cat": "PC 配件",
+      "orig_display": "$629.99"
+    },
+    {
+      "id": 13,
+      "name_zh": "微星 MAG X870E TOMAHAWK 主板",
+      "short": "MSI MAG X870E TOMAHAWK",
+      "price": 100,
+      "orig": 269.99,
+      "orig_note": "B&H",
+      "condition": "近全新（拆机）",
+      "usage": "",
+      "desc": "拆机配件，首张为商品图，第二张为整机实拍",
+      "photos": [
+        "13-motherboard.jpg",
+        "12-16-pc-build.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/2459694848179734",
+      "cat": "PC 配件",
+      "orig_display": "$269.99"
+    },
+    {
+      "id": 14,
+      "name_zh": "联力海景房机箱（ATX 版，非 Compact）",
+      "short": "联力 O11 Vision 机箱",
+      "price": 30,
+      "orig": 139.99,
+      "orig_note": "官方 MSRP",
+      "condition": "近全新（拆机）",
+      "usage": "",
+      "desc": "拆机配件，首张为商品图，第二张为整机实拍",
+      "photos": [
+        "14-case.jpg",
+        "12-16-pc-build.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/2718128605629228",
+      "cat": "PC 配件",
+      "orig_display": "$139.99"
+    },
+    {
+      "id": 15,
+      "name_zh": "微星 MPG A1250GS 1250W 电源",
+      "short": "MSI MPG A1250GS 1250W",
+      "price": 80,
+      "orig": 169.99,
+      "orig_note": "MSI 官方商店",
+      "condition": "近全新（拆机）",
+      "usage": "",
+      "desc": "拆机配件，首张为商品图，第二张为整机实拍",
+      "photos": [
+        "15-psu.jpg",
+        "12-16-pc-build.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/1158084140406329",
+      "cat": "PC 配件",
+      "orig_display": "$169.99"
+    },
+    {
+      "id": 16,
+      "name_zh": "酷冷至尊冰神 B360 Core II 水冷",
+      "short": "酷冷至尊 360 Core II 水冷",
+      "price": 30,
+      "orig": 99.99,
+      "orig_note": "Amazon",
+      "condition": "近全新（拆机）",
+      "usage": "",
+      "desc": "拆机配件，首张为商品图，第二张为整机实拍",
+      "photos": [
+        "16-aio.png",
+        "12-16-pc-build.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/941393585635596",
+      "cat": "PC 配件",
+      "orig_display": "$99.99"
+    },
+    {
+      "id": 17,
+      "name_zh": "FitStand 79\"×31\" 双电机电动升降桌",
+      "short": "FitStand 电动升降桌",
+      "price": 150,
+      "orig": 249.99,
+      "orig_note": "2026-08-29 Amazon 购入",
+      "condition": "近全新，功能完好",
+      "usage": "2026-08-29 购入",
+      "desc": "棕色拼接桌面，4 档记忆高度；仅桌子，桌面物品不含",
+      "photos": [
+        "17-desk.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/4579409845721304",
+      "cat": "家具",
+      "orig_display": "$249.99"
+    },
+    {
+      "id": 18,
+      "name_zh": "小米 Redmi G Pro 27U 显示器 + 机械臂支架",
+      "short": "Redmi G Pro 27U 显示器",
+      "price": 250,
+      "orig": 402.0,
+      "orig_note": "¥2,699 官方价（约 $402）",
+      "orig_display": "¥2,699（约 $402）",
+      "condition": "近全新",
+      "usage": "",
+      "desc": "27 英寸 Mini LED，双模刷新率 4K 160Hz / 1080p 320Hz；带双扬声器和电视系统，米家智能家居控制 + AI 助手；含机械臂支架",
+      "photos": [
+        "18-monitor-1.jpg",
+        "18-monitor-2.jpg"
+      ],
+      "url": "https://www.facebook.com/marketplace/item/2815048918953254",
+      "cat": "显示器"
+    }
+  ]
+};

@@ -1,0 +1,318 @@
+(function () {
+  'use strict';
+
+  var data = window.SALE_DATA;
+  var items = data.items;
+
+  // ---------- 工具 ----------
+
+  // 用 DOM API 建节点（textContent 赋值，避免名称里的 " < & 破坏结构）
+  function el(tag, attrs, children) {
+    var node = document.createElement(tag);
+    if (attrs) {
+      Object.keys(attrs).forEach(function (k) {
+        var v = attrs[k];
+        if (v === null || v === undefined || v === false) return;
+        if (k === 'text') node.textContent = v;
+        else if (k === 'className') node.className = v;
+        else node.setAttribute(k, v === true ? '' : v);
+      });
+    }
+    (children || []).forEach(function (c) {
+      if (c) node.appendChild(c);
+    });
+    return node;
+  }
+
+  function money(n) {
+    return '$' + n.toLocaleString('en-US');
+  }
+
+  function pad2(n) {
+    return (n < 10 ? '0' : '') + n;
+  }
+
+  function photoSrc(file) {
+    return 'photos/' + file;
+  }
+
+  function altText(item, i) {
+    return item.name_zh + ' 第 ' + (i + 1) + ' 张';
+  }
+
+  // ---------- 页头 / 页脚 ----------
+
+  var s = data.summary;
+  document.getElementById('site-title').textContent = data.title;
+  document.getElementById('site-sub').textContent =
+    data.location + ' · ' + data.pickup + ' · 更新于 ' + data.updated;
+  document.getElementById('site-summary').textContent =
+    s.count + ' 件 · 售价合计 ' + money(s.total_price) +
+    ' · 参考原价合计约 ' + money(Math.round(s.total_orig));
+  document.getElementById('site-note').textContent = data.note;
+
+  // ---------- 分类 chip ----------
+
+  var cats = [];
+  var catCount = {};
+  items.forEach(function (it) {
+    if (!(it.cat in catCount)) {
+      cats.push(it.cat);
+      catCount[it.cat] = 0;
+    }
+    catCount[it.cat] += 1;
+  });
+
+  var chipsBox = document.getElementById('chips');
+  var chips = [];
+
+  function addChip(label, count, value) {
+    var b = el('button', { type: 'button', className: 'chip', 'aria-pressed': 'false', 'data-cat': value }, [
+      el('span', { text: label }),
+      el('span', { className: 'chip-count', text: String(count) })
+    ]);
+    chips.push(b);
+    chipsBox.appendChild(b);
+  }
+
+  addChip('全部', items.length, '');
+  cats.forEach(function (c) { addChip(c, catCount[c], c); });
+
+  // ---------- 商品卡片 ----------
+
+  var grid = document.getElementById('grid');
+  var cards = [];
+
+  items.forEach(function (item, idx) {
+    var n = item.photos.length;
+    var num = '#' + pad2(item.id);
+
+    var img = el('img', {
+      className: 'stage-img',
+      src: photoSrc(item.photos[0]),
+      alt: altText(item, 0),
+      loading: idx < 2 ? 'eager' : 'lazy',
+      decoding: 'async'
+    });
+    var stageBtn = el('button', { type: 'button', className: 'stage-btn' }, [img]);
+    var count = n > 1 ? el('span', { className: 'stage-count', 'aria-hidden': 'true', text: '1/' + n }) : null;
+    var stage = el('div', { className: 'stage' }, [stageBtn, count]);
+
+    var thumbs = null;
+    var thumbBtns = [];
+    if (n > 1) {
+      thumbs = el('div', { className: 'thumbs', role: 'group', 'aria-label': '选择图片' });
+      item.photos.forEach(function (file, i) {
+        var t = el('button', {
+          type: 'button',
+          className: 'thumb',
+          'aria-pressed': i === 0 ? 'true' : 'false',
+          'aria-label': '显示第 ' + (i + 1) + ' 张'
+        }, [el('img', { src: photoSrc(file), alt: '', loading: 'lazy', decoding: 'async' })]);
+        thumbBtns.push(t);
+        thumbs.appendChild(t);
+      });
+    }
+
+    var facts = el('dl', { className: 'card-facts' }, [
+      el('dt', { text: '成色' }),
+      el('dd', { text: item.condition })
+    ]);
+    if (item.usage) {
+      facts.appendChild(el('dt', { text: '使用时长' }));
+      facts.appendChild(el('dd', { text: item.usage }));
+    }
+
+    var article = el('article', { className: 'card', id: 'item-' + item.id, 'data-cat': item.cat }, [
+      stage,
+      thumbs,
+      el('p', { className: 'card-meta' }, [
+        el('a', { href: '#item-' + item.id, text: num }),
+        document.createTextNode(' · ' + item.cat)
+      ]),
+      el('h2', { className: 'card-title', text: item.name_zh }),
+      el('p', { className: 'card-price' }, [
+        el('span', { className: 'price-now', text: money(item.price) }),
+        el('span', { className: 'price-orig', text: '参考原价 ' + item.orig_display })
+      ]),
+      facts,
+      item.desc ? el('p', { className: 'card-desc', text: item.desc }) : null,
+      el('div', { className: 'card-spacer' }),
+      el('a', {
+        className: 'card-link',
+        href: item.url,
+        target: '_blank',
+        rel: 'noopener',
+        text: '在 Facebook Marketplace 查看 ↗'
+      })
+    ]);
+
+    var card = {
+      item: item,
+      el: article,
+      img: img,
+      stageBtn: stageBtn,
+      count: count,
+      thumbBtns: thumbBtns,
+      index: 0
+    };
+
+    function show(i) {
+      card.index = i;
+      img.src = photoSrc(item.photos[i]);
+      img.alt = altText(item, i);
+      if (count) count.textContent = (i + 1) + '/' + n;
+      thumbBtns.forEach(function (t, j) {
+        t.setAttribute('aria-pressed', j === i ? 'true' : 'false');
+      });
+      stageBtn.setAttribute('aria-label', '查看大图：' + item.short + '，第 ' + (i + 1) + ' 张，共 ' + n + ' 张');
+    }
+
+    show(0);
+    thumbBtns.forEach(function (t, i) {
+      t.addEventListener('click', function () { show(i); });
+    });
+    stageBtn.addEventListener('click', function () { openLightbox(card); });
+
+    cards.push(card);
+    grid.appendChild(article);
+  });
+
+  // ---------- 筛选 ----------
+
+  function setFilter(value) {
+    chips.forEach(function (c) {
+      c.setAttribute('aria-pressed', c.getAttribute('data-cat') === value ? 'true' : 'false');
+    });
+    cards.forEach(function (c) {
+      c.el.hidden = !!value && c.item.cat !== value;
+    });
+  }
+
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      setFilter(c.getAttribute('data-cat'));
+      // 当前锚点指向的商品被筛掉时，清除失效 hash
+      var m = /^#item-(\d+)$/.exec(location.hash);
+      var target = m && document.getElementById('item-' + m[1]);
+      if (target && target.hidden) history.replaceState(null, '', location.pathname + location.search);
+    });
+  });
+  setFilter('');
+
+  // 锚点 #item-N：目标被筛选隐藏时先回到"全部"再定位
+  function revealHash() {
+    var m = /^#item-(\d+)$/.exec(location.hash);
+    if (!m) return;
+    var target = document.getElementById('item-' + m[1]);
+    if (!target) return;
+    if (target.hidden) setFilter('');
+    target.scrollIntoView();
+  }
+
+  window.addEventListener('hashchange', revealHash);
+  revealHash();
+
+  // ---------- 灯箱 ----------
+
+  var page = document.getElementById('page');
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-cap');
+  var lbPrev = document.getElementById('lb-prev');
+  var lbNext = document.getElementById('lb-next');
+  var lbClose = document.getElementById('lb-close');
+
+  var current = null; // { card, index }
+
+  function renderLightbox() {
+    var item = current.card.item;
+    var n = item.photos.length;
+    var i = current.index;
+    lbImg.src = photoSrc(item.photos[i]);
+    lbImg.alt = altText(item, i);
+    lbCap.textContent = '#' + pad2(item.id) + ' ' + item.short + ' · ' + (i + 1) + '/' + n;
+  }
+
+  function step(delta) {
+    var n = current.card.item.photos.length;
+    if (n < 2) return;
+    current.index = (current.index + delta + n) % n;
+    renderLightbox();
+  }
+
+  function openLightbox(card) {
+    current = { card: card, index: card.index };
+    var multi = card.item.photos.length > 1;
+    lbPrev.hidden = !multi;
+    lbNext.hidden = !multi;
+    renderLightbox();
+    lb.hidden = false;
+    document.documentElement.classList.add('is-locked');
+    page.inert = true;
+    lbClose.focus();
+  }
+
+  function closeLightbox() {
+    if (!current) return;
+    var opener = current.card.stageBtn;
+    current = null;
+    lb.hidden = true;
+    lbImg.removeAttribute('src');
+    document.documentElement.classList.remove('is-locked');
+    page.inert = false;
+    opener.focus();
+  }
+
+  lbPrev.addEventListener('click', function () { step(-1); });
+  lbNext.addEventListener('click', function () { step(1); });
+  lbClose.addEventListener('click', closeLightbox);
+
+  // 点背景（图片与按钮以外的区域）关闭
+  lb.addEventListener('click', function (e) {
+    if (e.target === lbImg || e.target === lbCap || e.target.closest('button')) return;
+    closeLightbox();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!current) return;
+    // 带 Alt/Ctrl/Meta 的方向键留给浏览器（如 Alt+← 后退）
+    if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && (e.altKey || e.ctrlKey || e.metaKey)) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closeLightbox();
+    } else if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      step(-1);
+    } else if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      step(1);
+    } else if (e.key === 'Tab') {
+      // 焦点困在灯箱内可见按钮之间
+      var focusables = [lbPrev, lbNext, lbClose].filter(function (b) { return !b.hidden; });
+      var pos = focusables.indexOf(document.activeElement);
+      var next = e.shiftKey
+        ? (pos <= 0 ? focusables.length - 1 : pos - 1)
+        : (pos === -1 || pos === focusables.length - 1 ? 0 : pos + 1);
+      e.preventDefault();
+      focusables[next].focus();
+    }
+  });
+
+  // 横滑 ≥40px 切换
+  var touchX = null;
+  var touchY = null;
+  lb.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) { touchX = null; return; }
+    touchX = e.touches[0].clientX;
+    touchY = e.touches[0].clientY;
+  }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (touchX === null || !current) return;
+    var t = e.changedTouches[0];
+    var dx = t.clientX - touchX;
+    var dy = t.clientY - touchY;
+    touchX = null;
+    if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
+  });
+})();
