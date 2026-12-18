@@ -393,8 +393,7 @@ window.SALE_DATA = {
       "usage": "",
       "desc": "若锐 RAWRAY 200X 双色温 COB 补光灯：高亮度，支持无线遥控与 App 控制，适合摄影、影棚、直播常亮补光；商品页标注 150W / 200X 双色温。",
       "photos": [
-        "22-light-1.jpg",
-        "22-light-2.jpg"
+        "22-light-1.jpg"
       ],
       "cat": "摄影"
     },
