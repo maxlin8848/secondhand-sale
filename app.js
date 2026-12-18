@@ -120,6 +120,28 @@
       });
     }
 
+    // 视频缩略图：只显示 poster，mp4 只在灯箱里加载
+    var videos = item.videos || [];
+    var vthumbs = null;
+    var videoBtns = [];
+    if (videos.length) {
+      vthumbs = el('div', { className: 'vthumbs', role: 'group', 'aria-label': '视频' });
+      videos.forEach(function (v, i) {
+        var b = el('button', {
+          type: 'button',
+          className: 'vthumb',
+          'aria-label': '播放视频：' + item.short + '，' + v.label + '（视频 ' + (i + 1) + '/' + videos.length + '）'
+        }, [
+          el('span', { className: 'vthumb-poster' }, [
+            el('img', { src: v.poster, alt: '', loading: 'lazy', decoding: 'async' })
+          ]),
+          el('span', { className: 'vthumb-label', text: v.label })
+        ]);
+        videoBtns.push(b);
+        vthumbs.appendChild(b);
+      });
+    }
+
     var facts = el('dl', { className: 'card-facts' }, [
       el('dt', { text: '成色' }),
       el('dd', { text: item.condition })
@@ -132,6 +154,7 @@
     var article = el('article', { className: 'card', id: 'item-' + item.id, 'data-cat': item.cat }, [
       stage,
       thumbs,
+      vthumbs,
       el('p', { className: 'card-meta' }, [
         el('a', { href: '#item-' + item.id, text: num }),
         document.createTextNode(' · ' + item.cat)
@@ -179,7 +202,11 @@
     thumbBtns.forEach(function (t, i) {
       t.addEventListener('click', function () { show(i); });
     });
-    stageBtn.addEventListener('click', function () { openLightbox(card); });
+    stageBtn.addEventListener('click', function () { openLightbox(card, card.index, stageBtn); });
+    // 媒体列表 = 先照片再视频，视频 i 的位置是 n + i
+    videoBtns.forEach(function (b, i) {
+      b.addEventListener('click', function () { openLightbox(card, n + i, b); });
+    });
 
     cards.push(card);
     grid.appendChild(article);
@@ -251,31 +278,72 @@
   var lbNext = document.getElementById('lb-next');
   var lbClose = document.getElementById('lb-close');
 
-  var current = null; // { card, index }
+  var current = null; // { card, index, opener }；index 是媒体序号：先照片再视频
+  var lbVideo = null; // 只在显示视频时存在
+
+  function mediaCount(item) {
+    return item.photos.length + (item.videos ? item.videos.length : 0);
+  }
+
+  // 暂停并清空 src，确保声音和下载都停止
+  function removeVideo() {
+    if (!lbVideo) return;
+    lbVideo.pause();
+    lbVideo.removeAttribute('src');
+    lbVideo.load();
+    lbVideo.remove();
+    lbVideo = null;
+  }
 
   function renderLightbox() {
     var item = current.card.item;
     var n = item.photos.length;
     var i = current.index;
-    lbImg.src = photoSrc(item.photos[i]);
-    lbImg.alt = altText(item, i);
-    lbCap.textContent = '#' + pad2(item.id) + ' ' + item.short + ' · ' + (i + 1) + '/' + n;
+    var head = '#' + pad2(item.id) + ' ' + item.short + ' · ';
+    removeVideo();
+    if (i < n) {
+      lbImg.hidden = false;
+      lbImg.src = photoSrc(item.photos[i]);
+      lbImg.alt = altText(item, i);
+      lbCap.textContent = head + (i + 1) + '/' + n;
+      return;
+    }
+    var vi = i - n;
+    var v = item.videos[vi];
+    var label = '视频 ' + (vi + 1) + '/' + item.videos.length + ' · ' + v.label;
+    lbImg.hidden = true;
+    lbImg.removeAttribute('src');
+    lbVideo = el('video', {
+      className: 'lb-video',
+      controls: true,
+      playsinline: true,
+      preload: 'metadata',
+      poster: v.poster,
+      'aria-label': item.short + ' ' + label
+    });
+    lbVideo.src = v.file;
+    lbImg.parentNode.insertBefore(lbVideo, lbCap);
+    lbCap.textContent = head + label;
+    // 由用户点击/按键触发，允许有声播放；被拒绝时保留控件供手动播放
+    var p = lbVideo.play();
+    if (p && p.catch) p.catch(function () {});
   }
 
   function step(delta) {
-    var n = current.card.item.photos.length;
+    var n = mediaCount(current.card.item);
     if (n < 2) return;
     current.index = (current.index + delta + n) % n;
     renderLightbox();
   }
 
-  function openLightbox(card) {
-    current = { card: card, index: card.index };
-    var multi = card.item.photos.length > 1;
+  function openLightbox(card, index, opener) {
+    current = { card: card, index: index, opener: opener };
+    var multi = mediaCount(card.item) > 1;
     lbPrev.hidden = !multi;
     lbNext.hidden = !multi;
-    renderLightbox();
+    lb.setAttribute('aria-label', card.item.videos && card.item.videos.length ? '图片与视频查看' : '图片查看');
     lb.hidden = false;
+    renderLightbox();
     document.documentElement.classList.add('is-locked');
     page.inert = true;
     lbClose.focus();
@@ -283,8 +351,9 @@
 
   function closeLightbox() {
     if (!current) return;
-    var opener = current.card.stageBtn;
+    var opener = current.opener;
     current = null;
+    removeVideo();
     lb.hidden = true;
     lbImg.removeAttribute('src');
     document.documentElement.classList.remove('is-locked');
@@ -296,9 +365,9 @@
   lbNext.addEventListener('click', function () { step(1); });
   lbClose.addEventListener('click', closeLightbox);
 
-  // 点背景（图片与按钮以外的区域）关闭
+  // 点背景（图片、视频与按钮以外的区域）关闭
   lb.addEventListener('click', function (e) {
-    if (e.target === lbImg || e.target === lbCap || e.target.closest('button')) return;
+    if (e.target === lbImg || e.target === lbCap || (lbVideo && e.target === lbVideo) || e.target.closest('button')) return;
     closeLightbox();
   });
 
@@ -306,6 +375,8 @@
     if (!current) return;
     // 带 Alt/Ctrl/Meta 的方向键留给浏览器（如 Alt+← 后退）
     if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && (e.altKey || e.ctrlKey || e.metaKey)) return;
+    // 焦点在视频上时 ←/→ 交给原生控件（快进/快退）
+    if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && lbVideo && document.activeElement === lbVideo) return;
     if (e.key === 'Escape') {
       e.preventDefault();
       closeLightbox();
@@ -316,8 +387,8 @@
       e.preventDefault();
       step(1);
     } else if (e.key === 'Tab') {
-      // 焦点困在灯箱内可见按钮之间
-      var focusables = [lbPrev, lbNext, lbClose].filter(function (b) { return !b.hidden; });
+      // 焦点困在灯箱内的视频与可见按钮之间
+      var focusables = [lbVideo, lbPrev, lbNext, lbClose].filter(function (b) { return b && !b.hidden; });
       var pos = focusables.indexOf(document.activeElement);
       var next = e.shiftKey
         ? (pos <= 0 ? focusables.length - 1 : pos - 1)
@@ -332,6 +403,11 @@
   var touchY = null;
   lb.addEventListener('touchstart', function (e) {
     if (e.touches.length !== 1) { touchX = null; return; }
+    // 从视频底部控件条开始的拖动（拖进度条）不算横滑
+    if (lbVideo && e.target === lbVideo && e.touches[0].clientY > lbVideo.getBoundingClientRect().bottom - 64) {
+      touchX = null;
+      return;
+    }
     touchX = e.touches[0].clientX;
     touchY = e.touches[0].clientY;
   }, { passive: true });

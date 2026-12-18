@@ -5,9 +5,9 @@ window.SALE_DATA = {
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 19,
-    "total_price": 56385,
-    "total_orig": 76185.01
+    "count": 25,
+    "total_price": 56755,
+    "total_orig": 76662.39
   },
   "note": "",
   "items": [
@@ -340,7 +340,7 @@ window.SALE_DATA = {
       "orig_note": "订单税前合计 $64,130；伊利诺伊州 Urbana 车辆销售税 6.25% → 含税 $68,138.13",
       "condition": "约 30,000 miles · Clean Title · 无事故 · 前脸贴车衣（PPF）",
       "usage": "",
-      "desc": "Tesla Model 3 Performance Dual Motor AWD（Ultra Red）：20″ Warp 轮毂、黑色高级内饰、Autopilot、Full Self-Driving（Supervised，$8,000）。目前约 30,000 miles，Clean Title，无事故，前脸贴了车衣（front PPF）。订单税前总价 $64,130，按伊利诺伊州 6.25% 车辆税含税约 $68,138；伊利诺伊州私人交易买家过户另缴 RUT-50 车辆使用税 $2,600，买家税后约 $55,600。",
+      "desc": "Tesla Model 3 Performance Dual Motor AWD（Ultra Red）：20″ Warp 轮毂、黑色高级内饰、Autopilot、FSD（Full Self-Driving）已买断（$8,000）。目前约 30,000 miles，Clean Title，无事故，前脸贴了车衣（front PPF）。订单税前总价 $64,130，按伊利诺伊州 6.25% 车辆税含税约 $68,138；伊利诺伊州私人交易买家过户另缴 RUT-50 车辆使用税 $2,600，买家税后约 $55,600。",
       "photos": [
         "19-model3-1.jpg",
         "19-model3-2.jpg",
@@ -351,7 +351,126 @@ window.SALE_DATA = {
         "19-model3-7.jpg"
       ],
       "url": "",
-      "cat": "汽车"
+      "cat": "汽车",
+      "videos": [
+        {
+          "file": "media/19-model3-video-1.mp4",
+          "poster": "media/19-model3-video-1-poster.jpg",
+          "label": "中控屏实拍"
+        },
+        {
+          "file": "media/19-model3-video-2.mp4",
+          "poster": "media/19-model3-video-2-poster.jpg",
+          "label": "夜间行驶实拍"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name_zh": "Wilson Clash 100 V3 网球拍",
+      "short": "Wilson Clash 100 V3 网球拍",
+      "price": 200,
+      "orig": 299.0,
+      "orig_display": "$299.00",
+      "orig_note": "Wilson 官网",
+      "condition": "使用次数个位数，近全新",
+      "usage": "",
+      "desc": "Wilson Clash 100 V3 网球拍，官网原价 $299.00（Uncovered，无拍套）；使用次数个位数，成色近全新。",
+      "photos": [
+        "20-racket-1.jpg",
+        "20-racket-2.jpg"
+      ],
+      "url": "",
+      "cat": "运动"
+    },
+    {
+      "id": 21,
+      "name_zh": "相机/手机三脚架（加长款 1.8m）",
+      "short": "加长款三脚架 1.8m",
+      "price": 10,
+      "orig": 34.52,
+      "orig_display": "¥230 起（约 $34.52 起）",
+      "orig_note": "淘宝页面：¥230 起，约 $34.52–50.58",
+      "condition": "二手",
+      "usage": "",
+      "desc": "加长款相机/手机三脚架：铝合金，三维云台，自重 1.3kg，承重 3kg，最高约 1.8m，收纳约 51cm；手机、单反、微单通用。",
+      "photos": [
+        "21-tripod-1.jpg",
+        "21-tripod-2.jpg",
+        "21-tripod-3.jpg"
+      ],
+      "url": "",
+      "cat": "摄影"
+    },
+    {
+      "id": 22,
+      "name_zh": "若锐 RAWRAY 200X 双色温补光灯",
+      "short": "若锐 RAWRAY 200X 补光灯",
+      "price": 100,
+      "orig": 143.86,
+      "orig_display": "¥958.4 起（约 $144）",
+      "orig_note": "淘宝优惠前 ¥958.4 起（券后 ¥842.4 起，约 $126.44 起）",
+      "condition": "二手",
+      "usage": "",
+      "desc": "若锐 RAWRAY 200X 双色温 COB 补光灯：高亮度，支持无线遥控与 App 控制，适合摄影、影棚、直播常亮补光；商品页标注 150W / 200X 双色温。",
+      "photos": [
+        "22-light-1.jpg",
+        "22-light-2.jpg"
+      ],
+      "url": "",
+      "cat": "摄影"
+    },
+    {
+      "id": 23,
+      "name_zh": "保荣口八角柔光箱 120cm（含格栅、便携包）",
+      "short": "120cm 八角柔光箱",
+      "price": 20,
+      "orig": 0,
+      "orig_display": "未标",
+      "orig_note": "原价未提供；同类 120cm 保荣口八角柔光箱参考价约 $40",
+      "condition": "二手",
+      "usage": "",
+      "desc": "保荣口八角柔光箱，八角 120cm，双层柔光布，含格栅和便携包。标配：柔光箱×1、支撑杆×8、保荣卡盘×1、柔光布×2、格栅×1、便携袋×1。",
+      "photos": [
+        "23-softbox-1.jpg"
+      ],
+      "url": "",
+      "cat": "摄影"
+    },
+    {
+      "id": 24,
+      "name_zh": "摄影 C 架魔术腿（含横臂）",
+      "short": "C 架魔术腿",
+      "price": 30,
+      "orig": 0,
+      "orig_display": "未标",
+      "orig_note": "原价未提供；同类不锈钢 C 架横臂套装约 $30–200",
+      "condition": "二手",
+      "usage": "",
+      "desc": "不锈钢摄影 C 架魔术腿（C-stand），三脚底座、两节中轴、带横臂和夹具，可挂摄影灯、柔光箱、反光板等。",
+      "photos": [
+        "24-stand-1.jpg",
+        "24-stand-2.jpg"
+      ],
+      "url": "",
+      "cat": "摄影"
+    },
+    {
+      "id": 25,
+      "name_zh": "2.8m 加粗加厚灯架（折叠 94cm）",
+      "short": "2.8m 灯架",
+      "price": 10,
+      "orig": 0,
+      "orig_display": "未标",
+      "orig_note": "原价未提供",
+      "condition": "二手",
+      "usage": "",
+      "desc": "2.8m 加粗加厚摄影灯架：内置弹簧防冲撞，顶部相机/云台/闪光灯接口，三节升降，折叠后约 94cm。",
+      "photos": [
+        "25-lightstand-1.jpg"
+      ],
+      "url": "",
+      "cat": "摄影"
     }
   ]
 };

@@ -242,6 +242,77 @@ button {
   object-fit: cover;
 }
 
+/* 视频缩略图：竖版 poster + 播放三角 + 小字 label */
+.vthumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.vthumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 4px 14px 4px 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 150ms;
+}
+
+.vthumb:hover { border-color: var(--line-hover); }
+
+.vthumb-poster {
+  position: relative;
+  flex: none;
+  width: 36px;
+  height: 64px;
+  border-radius: 6px;
+  background: var(--stage);
+  overflow: hidden;
+}
+
+.vthumb-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 播放三角：圆底 + 三角，纯 CSS */
+.vthumb-poster::before,
+.vthumb-poster::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+
+.vthumb-poster::before {
+  width: 24px;
+  height: 24px;
+  margin: -12px 0 0 -12px;
+  border-radius: 999px;
+  background: rgba(17, 17, 17, .6);
+}
+
+.vthumb-poster::after {
+  margin: -6px 0 0 -3px;
+  border-style: solid;
+  border-width: 6px 0 6px 10px;
+  border-color: transparent transparent transparent #FFFFFF;
+}
+
+.vthumb-label {
+  font-size: 13px;
+  line-height: 18px;
+  overflow-wrap: anywhere;
+}
+
 /* 文字区 */
 .card-meta {
   margin-top: 14px;
@@ -365,11 +436,14 @@ button {
   gap: 12px;
 }
 
-.lb-img {
+.lb-img,
+.lb-video {
   max-width: 92vw;
   max-height: 84vh;
   object-fit: contain;
 }
+
+.lb-video { background: #000000; }
 
 .lb-cap {
   color: rgba(255, 255, 255, .88);
