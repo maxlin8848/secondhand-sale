@@ -7,7 +7,7 @@ window.SALE_DATA = {
   "summary": {
     "count": 18,
     "total_price": 3385,
-    "total_orig": 8226.87
+    "total_orig": 8046.88
   },
   "note": "原价为官方或主流零售渠道参考价（2026-12 查询），非购买凭证金额；“使用时长”仅在有记录的商品上标注。",
   "items": [
@@ -210,8 +210,8 @@ window.SALE_DATA = {
       "name_zh": "十全 TeamGroup T-Force Vulcan 32GB DDR5 6000MHz 内存（黑色无光）",
       "short": "T-Force Vulcan 32GB DDR5",
       "price": 350,
-      "orig": 629.99,
-      "orig_note": "当前零售参考价",
+      "orig": 450.0,
+      "orig_note": "用户提供的参考原价",
       "condition": "近全新（拆机）",
       "usage": "",
       "desc": "拆机配件，首张为商品图，第二张为整机实拍",
@@ -221,7 +221,7 @@ window.SALE_DATA = {
       ],
       "url": "https://www.facebook.com/marketplace/item/1715245980124153",
       "cat": "PC 配件",
-      "orig_display": "$629.99"
+      "orig_display": "$450.00"
     },
     {
       "id": 13,
