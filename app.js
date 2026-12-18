@@ -143,14 +143,15 @@
       ]),
       facts,
       item.desc ? el('p', { className: 'card-desc', text: item.desc }) : null,
-      el('div', { className: 'card-spacer' }),
-      el('a', {
+      // 没有链接（url 为空）的商品不渲染按钮及其上方间距
+      item.url ? el('div', { className: 'card-spacer' }) : null,
+      item.url ? el('a', {
         className: 'card-link',
         href: item.url,
         target: '_blank',
         rel: 'noopener',
         text: '在 Facebook Marketplace 查看 ↗'
-      })
+      }) : null
     ]);
 
     var card = {
@@ -205,6 +206,27 @@
     });
   });
   setFilter('');
+
+  // ---------- 排序 ----------
+
+  // 只调整卡片在网格中的 DOM 顺序；隐藏状态与 id 不变，筛选和锚点照常工作。
+  // 同价按编号升序，保证顺序稳定。
+  var sorters = {
+    'price-desc': function (a, b) { return b.item.price - a.item.price || a.item.id - b.item.id; },
+    'price-asc': function (a, b) { return a.item.price - b.item.price || a.item.id - b.item.id; },
+    'id': function (a, b) { return a.item.id - b.item.id; }
+  };
+
+  function setSort(value) {
+    cards.slice().sort(sorters[value]).forEach(function (c) {
+      grid.appendChild(c.el);
+    });
+  }
+
+  var sortSelect = document.getElementById('sort');
+  sortSelect.addEventListener('change', function () { setSort(sortSelect.value); });
+  // 用控件当前值（浏览器回退时可能恢复为上次的选择）
+  setSort(sortSelect.value);
 
   // 锚点 #item-N：目标被筛选隐藏时先回到"全部"再定位
   function revealHash() {

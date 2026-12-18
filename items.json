@@ -1,12 +1,12 @@
 {
-  "title": "二手好物出售",
+  "title": "毕业出二手",
   "location": "Champaign, IL",
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 18,
-    "total_price": 3385,
-    "total_orig": 8046.88
+    "count": 19,
+    "total_price": 56385,
+    "total_orig": 76185.01
   },
   "note": "",
   "items": [
@@ -328,6 +328,29 @@
       ],
       "url": "https://www.facebook.com/marketplace/item/2815048918953254",
       "cat": "显示器"
+    },
+    {
+      "id": 19,
+      "name_zh": "特斯拉 Tesla Model 3 Performance 双电机四驱（Ultra Red）",
+      "short": "Tesla Model 3 Performance",
+      "price": 53000,
+      "orig": 68138.13,
+      "orig_display": "$64,130（税前）· 含税约 $68,138",
+      "orig_note": "订单税前合计 $64,130；伊利诺伊州 Urbana 车辆销售税 6.25% → 含税 $68,138.13",
+      "condition": "约 30,000 miles · Clean Title · 无事故 · 前脸贴车衣（PPF）",
+      "usage": "",
+      "desc": "Tesla Model 3 Performance Dual Motor AWD（Ultra Red）：20″ Warp 轮毂、黑色高级内饰、Autopilot、Full Self-Driving（Supervised，$8,000）。目前约 30,000 miles，Clean Title，无事故，前脸贴了车衣（front PPF）。订单税前总价 $64,130，按伊利诺伊州 6.25% 车辆税含税约 $68,138；伊利诺伊州私人交易买家过户另缴 RUT-50 车辆使用税 $2,600，买家税后约 $55,600。",
+      "photos": [
+        "19-model3-1.jpg",
+        "19-model3-2.jpg",
+        "19-model3-3.jpg",
+        "19-model3-4.jpg",
+        "19-model3-5.jpg",
+        "19-model3-6.jpg",
+        "19-model3-7.jpg"
+      ],
+      "url": "",
+      "cat": "汽车"
     }
   ]
 }

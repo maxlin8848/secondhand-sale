@@ -3,22 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>二手好物出售 · Champaign, IL</title>
-  <meta name="description" content="Champaign, IL 二手闲置出售，仅限自提。">
+  <title>毕业出二手 · Champaign, IL</title>
+  <meta name="description" content="Champaign, IL 毕业出二手，仅限自提。">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="page" id="page">
     <header class="wrap site-header">
-      <h1 class="site-title" id="site-title">二手好物出售</h1>
+      <h1 class="site-title" id="site-title">毕业出二手</h1>
       <p class="site-sub" id="site-sub"></p>
       <p class="site-summary" id="site-summary"></p>
     </header>
 
     <main class="wrap">
-      <nav class="filter" aria-label="分类筛选">
-        <div class="chips" id="chips"></div>
-      </nav>
+      <div class="filter">
+        <nav class="chips" id="chips" aria-label="分类筛选"></nav>
+        <select class="sort" id="sort" aria-label="排序方式">
+          <option value="price-desc" selected>价格从高到低</option>
+          <option value="price-asc">价格从低到高</option>
+          <option value="id">编号顺序</option>
+        </select>
+      </div>
       <noscript><p class="noscript">请启用 JavaScript 以查看商品列表。</p></noscript>
       <div class="grid" id="grid"></div>
     </main>
