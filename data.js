@@ -356,7 +356,7 @@ window.SALE_DATA = {
       "orig_note": "Wilson 官网",
       "condition": "使用次数个位数，近全新",
       "usage": "",
-      "desc": "Wilson Clash 100 V3 网球拍，官网原价 $299.00（Uncovered，无拍套）；使用次数个位数，成色近全新。",
+      "desc": "Wilson Clash 100 V3 网球拍，拍柄 G1（1 号柄）；附一个 Wilson 网球拍包。官网原价 $299.00；使用次数个位数，成色近全新。",
       "photos": [
         "20-racket-1.jpg",
         "20-racket-2.jpg"
