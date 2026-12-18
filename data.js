@@ -322,7 +322,7 @@ window.SALE_DATA = {
       "orig_note": "订单税前合计 $64,130；伊利诺伊州 Urbana 车辆销售税 6.25% → 含税 $68,138.13",
       "condition": "约 30,000 miles · Clean Title · 无事故 · 前脸贴车衣（PPF）",
       "usage": "",
-      "desc": "Tesla Model 3 Performance 双电机四驱（Dual Motor AWD，Ultra Red）：510 匹马力、547 lb-ft 峰值扭矩、2.8 秒破百、EPA 续航 309 miles、CDC 自适应悬挂、Performance 桶椅、20″ Warp 轮毂、黑色高级内饰、15 扬声器高级环绕声音响、座椅通风加热、Autopilot、FSD（Full Self-Driving）已买断（$8,000）。目前约 30,000 miles，Clean Title，无事故，前脸贴了车衣（front PPF）；另赠送一套冬季胎。订单税前总价 $64,130，按伊利诺伊州 6.25% 车辆税含税约 $68,138；伊利诺伊州私人交易买家过户另缴 RUT-50 车辆使用税 $2,600，买家税后约 $55,600。",
+      "desc": "Tesla Model 3 Performance 双电机四驱（Dual Motor AWD，Ultra Red）：510 匹马力、742 N·m 峰值扭矩、2.8 秒破百、EPA 续航 309 miles、CDC 自适应悬挂、Performance 桶椅、20″ Warp 轮毂、黑色高级内饰、15 扬声器高级环绕声音响、座椅通风加热、Autopilot、FSD（Full Self-Driving）已买断（$8,000）。目前约 30,000 miles，Clean Title，无事故，前脸贴了车衣（front PPF）；另赠送一套冬季胎。订单税前总价 $64,130，按伊利诺伊州 6.25% 车辆税含税约 $68,138；伊利诺伊州私人交易买家过户另缴 RUT-50 车辆使用税 $2,600，买家税后约 $55,600。",
       "photos": [
         "19-model3-1.jpg",
         "19-model3-2.jpg",
