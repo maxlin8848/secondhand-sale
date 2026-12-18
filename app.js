@@ -253,11 +253,8 @@
     'id': function (a, b) { return a.item.id - b.item.id; }
   };
 
-  // 已售出始终排在未售出之后，组内沿用所选规则
   function setSort(value) {
-    cards.slice().sort(function (a, b) {
-      return (a.item.sold === true) - (b.item.sold === true) || sorters[value](a, b);
-    }).forEach(function (c) {
+    cards.slice().sort(sorters[value]).forEach(function (c) {
       grid.appendChild(c.el);
     });
   }

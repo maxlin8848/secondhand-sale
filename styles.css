@@ -426,21 +426,29 @@ button {
   font-size: 13px;
 }
 
-/* 已售出：中性色徽标 + 售价弱化 */
+/* 已售出：红色徽标 + 图片灰度 + 售价弱化 */
 .sold-badge {
   position: absolute;
   top: 8px;
   left: 8px;
   z-index: 1;
-  padding: 2px 8px;
-  border: 1px solid var(--line-hover);
+  padding: 3px 12px;
   border-radius: 999px;
-  background: var(--card);
-  color: var(--text);
-  font-size: 12px;
-  line-height: 18px;
-  font-weight: 600;
+  background: #B5441B;
+  color: #fff;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
   pointer-events: none;
+}
+
+.is-sold .stage-img,
+.is-sold .thumb img,
+.is-sold .vthumb-poster img {
+  filter: grayscale(1);
+  opacity: 0.85;
 }
 
 .is-sold .price-now {
