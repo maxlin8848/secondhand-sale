@@ -28,7 +28,6 @@ window.SALE_DATA = {
         "01-chair-4.jpg",
         "01-chair-5.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/2964917350550001",
       "cat": "家具",
       "orig_display": "$599.99"
     },
@@ -45,7 +44,6 @@ window.SALE_DATA = {
       "photos": [
         "02-dyson-v8.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/1635215627920224",
       "cat": "家电",
       "orig_display": "$449.99"
     },
@@ -62,7 +60,6 @@ window.SALE_DATA = {
       "photos": [
         "03-microwave.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/1520009153373958",
       "cat": "家电",
       "orig_display": "$169.00"
     },
@@ -79,7 +76,6 @@ window.SALE_DATA = {
       "photos": [
         "04-cold-brew.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/1195141226810609",
       "cat": "厨房",
       "orig_display": "$19.99"
     },
@@ -96,7 +92,6 @@ window.SALE_DATA = {
       "photos": [
         "05-grinder.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/1220312070525335",
       "cat": "厨房",
       "orig_display": "$169.00"
     },
@@ -114,7 +109,6 @@ window.SALE_DATA = {
         "06-keyboard-1.jpg",
         "06-keyboard-2.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/3299525173573920",
       "cat": "外设",
       "orig_display": "$159.99"
     },
@@ -131,7 +125,6 @@ window.SALE_DATA = {
       "photos": [
         "07-adam-t8v.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/2941290489584167",
       "cat": "音频",
       "orig_display": "$719.98"
     },
@@ -148,7 +141,6 @@ window.SALE_DATA = {
       "photos": [
         "08-evo4.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/2395450111217944",
       "cat": "音频",
       "orig_display": "$179.00"
     },
@@ -165,7 +157,6 @@ window.SALE_DATA = {
       "photos": [
         "09-lg-g5.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/1723484595787369",
       "cat": "影音",
       "orig_display": "$2,499.00"
     },
@@ -182,7 +173,6 @@ window.SALE_DATA = {
       "photos": [
         "10-mic.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/1861240801661502",
       "cat": "音频",
       "orig_display": "$249.00"
     },
@@ -201,7 +191,6 @@ window.SALE_DATA = {
         "11-yoga-2.jpg",
         "11-yoga-3.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/1716264866829749",
       "cat": "电脑",
       "orig_display": "$1,049.99"
     },
@@ -219,7 +208,6 @@ window.SALE_DATA = {
         "12-ram.jpg",
         "12-16-pc-build.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/1715245980124153",
       "cat": "PC 配件",
       "orig_display": "$450.00"
     },
@@ -237,7 +225,6 @@ window.SALE_DATA = {
         "13-motherboard.jpg",
         "12-16-pc-build.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/2459694848179734",
       "cat": "PC 配件",
       "orig_display": "$269.99"
     },
@@ -255,7 +242,6 @@ window.SALE_DATA = {
         "14-case.jpg",
         "12-16-pc-build.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/2718128605629228",
       "cat": "PC 配件",
       "orig_display": "$139.99"
     },
@@ -273,7 +259,6 @@ window.SALE_DATA = {
         "15-psu.jpg",
         "12-16-pc-build.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/1158084140406329",
       "cat": "PC 配件",
       "orig_display": "$169.99"
     },
@@ -291,7 +276,6 @@ window.SALE_DATA = {
         "16-aio.png",
         "12-16-pc-build.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/941393585635596",
       "cat": "PC 配件",
       "orig_display": "$99.99"
     },
@@ -308,7 +292,6 @@ window.SALE_DATA = {
       "photos": [
         "17-desk.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/4579409845721304",
       "cat": "家具",
       "orig_display": "$249.99"
     },
@@ -327,7 +310,6 @@ window.SALE_DATA = {
         "18-monitor-1.jpg",
         "18-monitor-2.jpg"
       ],
-      "url": "https://www.facebook.com/marketplace/item/2815048918953254",
       "cat": "显示器"
     },
     {
@@ -350,7 +332,6 @@ window.SALE_DATA = {
         "19-model3-6.jpg",
         "19-model3-7.jpg"
       ],
-      "url": "",
       "cat": "汽车",
       "videos": [
         {
@@ -380,7 +361,6 @@ window.SALE_DATA = {
         "20-racket-1.jpg",
         "20-racket-2.jpg"
       ],
-      "url": "",
       "cat": "运动"
     },
     {
@@ -399,7 +379,6 @@ window.SALE_DATA = {
         "21-tripod-2.jpg",
         "21-tripod-3.jpg"
       ],
-      "url": "",
       "cat": "摄影"
     },
     {
@@ -417,7 +396,6 @@ window.SALE_DATA = {
         "22-light-1.jpg",
         "22-light-2.jpg"
       ],
-      "url": "",
       "cat": "摄影"
     },
     {
@@ -434,7 +412,6 @@ window.SALE_DATA = {
       "photos": [
         "23-softbox-1.jpg"
       ],
-      "url": "",
       "cat": "摄影"
     },
     {
@@ -452,7 +429,6 @@ window.SALE_DATA = {
         "24-stand-1.jpg",
         "24-stand-2.jpg"
       ],
-      "url": "",
       "cat": "摄影"
     },
     {
@@ -469,7 +445,6 @@ window.SALE_DATA = {
       "photos": [
         "25-lightstand-1.jpg"
       ],
-      "url": "",
       "cat": "摄影"
     },
     {
@@ -486,7 +461,6 @@ window.SALE_DATA = {
       "photos": [
         "26-softbox2-1.jpg"
       ],
-      "url": "",
       "cat": "摄影"
     }
   ]

@@ -1,6 +1,6 @@
 # 毕业出二手
 
-纯静态网页（原生 HTML/CSS/JS，无构建、无依赖），展示 `items.json` 中的全部闲置（默认按价格从高到低排列，可切换排序）。`url` 留空的商品不显示 Marketplace 按钮。
+纯静态网页（原生 HTML/CSS/JS，无构建、无依赖），展示 `items.json` 中的全部闲置（默认按价格从高到低排列，可切换排序），页头附微信二维码。
 
 ## 文件
 
@@ -12,6 +12,7 @@
 | `data.js` | 由 `items.json` 原样生成的数据（`window.SALE_DATA`） |
 | `photos/` | 网页用图 |
 | `media/` | 视频及封面（`videos` 字段引用，只在灯箱里加载 mp4） |
+| `assets/` | 页头微信二维码 `wechat-qr.jpg` |
 
 ## 本地预览
 
@@ -31,6 +32,6 @@ python3 -c 'import json; d=json.load(open("items.json",encoding="utf-8")); open(
 
 ## 部署到 GitHub Pages
 
-1. 把 `index.html`、`styles.css`、`app.js`、`data.js`、`photos/`、`media/` 放到仓库根目录并推送（`photos-orig/`、`design/` 不需要发布）。
+1. 把 `index.html`、`styles.css`、`app.js`、`data.js`、`photos/`、`media/`、`assets/` 放到仓库根目录并推送（`photos-orig/`、`design/` 不需要发布）。
 2. 仓库 Settings → Pages → Source 选 “Deploy from a branch”，分支选 `main`、目录 `/ (root)`。
 3. 访问 `https://<用户名>.github.io/<仓库名>/`。所有资源都是相对路径，子路径下可直接使用。

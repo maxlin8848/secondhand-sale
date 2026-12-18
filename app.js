@@ -165,16 +165,7 @@
         el('span', { className: 'price-orig', text: '参考原价 ' + item.orig_display })
       ]),
       facts,
-      item.desc ? el('p', { className: 'card-desc', text: item.desc }) : null,
-      // 没有链接（url 为空）的商品不渲染按钮及其上方间距
-      item.url ? el('div', { className: 'card-spacer' }) : null,
-      item.url ? el('a', {
-        className: 'card-link',
-        href: item.url,
-        target: '_blank',
-        rel: 'noopener',
-        text: '在 Facebook Marketplace 查看 ↗'
-      }) : null
+      item.desc ? el('p', { className: 'card-desc', text: item.desc }) : null
     ]);
 
     var card = {

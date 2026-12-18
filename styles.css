@@ -77,6 +77,49 @@ button {
   font-weight: 600;
 }
 
+/* 微信联系：左图右文的小卡片条 */
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 420px;
+  margin-top: 16px;
+  padding: 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.contact-qr {
+  flex: none;
+  display: block;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.contact-qr img {
+  width: 128px;
+  height: auto;
+}
+
+.contact-title {
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 600;
+}
+
+.contact-id {
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+.contact-hint {
+  margin-top: 4px;
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 20px;
+}
+
 /* ---------- 分类 chip ---------- */
 
 .filter {
@@ -375,26 +418,6 @@ button {
   overflow-wrap: anywhere;
 }
 
-.card-link {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  padding: 8px;
-  text-align: center;
-  border-radius: 8px;
-  background: var(--btn);
-  color: #FFFFFF;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background-color 150ms;
-}
-
-/* 按钮与上方内容至少留 16px；双栏等高时按钮贴底对齐 */
-.card-spacer { flex: 1 0 16px; }
-
-.card-link:hover { background: var(--btn-hover); }
-
 /* ---------- 页脚 ---------- */
 
 .site-footer {
@@ -493,6 +516,10 @@ button {
     font-size: 32px;
     line-height: 40px;
   }
+
+  .contact { margin-top: 20px; }
+
+  .contact-qr img { width: 144px; }
 
   .chips {
     flex: 1 1 0;
