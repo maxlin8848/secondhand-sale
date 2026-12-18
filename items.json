@@ -4,8 +4,8 @@
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 25,
-    "total_price": 56755,
+    "count": 26,
+    "total_price": 56775,
     "total_orig": 76662.39
   },
   "note": "",
@@ -467,6 +467,23 @@
       "desc": "2.8m 加粗加厚摄影灯架：内置弹簧防冲撞，顶部相机/云台/闪光灯接口，三节升降，折叠后约 94cm。",
       "photos": [
         "25-lightstand-1.jpg"
+      ],
+      "url": "",
+      "cat": "摄影"
+    },
+    {
+      "id": 26,
+      "name_zh": "球形柔光箱 φ650mm（灯笼柔光箱）",
+      "short": "φ650mm 球形柔光箱",
+      "price": 20,
+      "orig": 0,
+      "orig_display": "未标",
+      "orig_note": "原价未提供",
+      "condition": "二手",
+      "usage": "",
+      "desc": "球形/灯笼柔光箱，直径 φ650mm、高 560mm；柔光均匀，适合人像、直播和影棚布光。",
+      "photos": [
+        "26-softbox2-1.jpg"
       ],
       "url": "",
       "cat": "摄影"
