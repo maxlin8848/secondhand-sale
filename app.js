@@ -107,7 +107,9 @@
     });
     var stageBtn = el('button', { type: 'button', className: 'stage-btn' }, [img]);
     var count = n > 1 ? el('span', { className: 'stage-count', 'aria-hidden': 'true', text: '1/' + n }) : null;
-    var stage = el('div', { className: 'stage' }, [stageBtn, count]);
+    var sold = item.sold === true;
+    var soldBadge = sold ? el('span', { className: 'sold-badge', text: '已售出' }) : null;
+    var stage = el('div', { className: 'stage' }, [soldBadge, stageBtn, count]);
 
     var thumbs = null;
     var thumbBtns = [];
@@ -156,7 +158,7 @@
       facts.appendChild(el('dd', { text: item.usage }));
     }
 
-    var article = el('article', { className: isCar ? 'card card--car' : 'card', id: 'item-' + item.id, 'data-cat': item.cat }, [
+    var article = el('article', { className: (isCar ? 'card card--car' : 'card') + (sold ? ' is-sold' : ''), id: 'item-' + item.id, 'data-cat': item.cat }, [
       el('div', { className: 'card-media' }, [stage, thumbs, vthumbs]),
       el('div', { className: 'card-body' }, [
         el('p', { className: 'card-meta' }, [
@@ -251,8 +253,11 @@
     'id': function (a, b) { return a.item.id - b.item.id; }
   };
 
+  // 已售出始终排在未售出之后，组内沿用所选规则
   function setSort(value) {
-    cards.slice().sort(sorters[value]).forEach(function (c) {
+    cards.slice().sort(function (a, b) {
+      return (a.item.sold === true) - (b.item.sold === true) || sorters[value](a, b);
+    }).forEach(function (c) {
       grid.appendChild(c.el);
     });
   }

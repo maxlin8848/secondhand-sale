@@ -5,9 +5,9 @@ window.SALE_DATA = {
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 25,
-    "total_price": 3775,
-    "total_orig": 8524.26
+    "count": 24,
+    "total_price": 3575,
+    "total_orig": 7924.27
   },
   "note": "",
   "items": [
@@ -29,7 +29,8 @@ window.SALE_DATA = {
         "01-chair-5.jpg"
       ],
       "cat": "家具",
-      "orig_display": "$599.99"
+      "orig_display": "$599.99",
+      "sold": true
     },
     {
       "id": 2,

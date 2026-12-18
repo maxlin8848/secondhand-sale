@@ -426,6 +426,28 @@ button {
   font-size: 13px;
 }
 
+/* 已售出：中性色徽标 + 售价弱化 */
+.sold-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1;
+  padding: 2px 8px;
+  border: 1px solid var(--line-hover);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.is-sold .price-now {
+  color: #9A938A;
+  text-decoration: line-through;
+}
+
 .card-facts {
   display: grid;
   grid-template-columns: auto 1fr;
