@@ -3,6 +3,9 @@
 
   var data = window.SALE_DATA;
   var items = data.items;
+  // 汽车单独成区；筛选、排序、chip 计数只针对其他闲置
+  var cars = items.filter(function (it) { return it.cat === '汽车'; });
+  var others = items.filter(function (it) { return it.cat !== '汽车'; });
 
   // ---------- 工具 ----------
 
@@ -46,9 +49,10 @@
   document.getElementById('site-title').textContent = data.title;
   document.getElementById('site-sub').textContent =
     data.location + ' · ' + data.pickup + ' · 更新于 ' + data.updated;
-  document.getElementById('site-summary').textContent =
-    s.count + ' 件 · 售价合计 ' + money(s.total_price) +
-    ' · 参考原价合计约 ' + money(Math.round(s.total_orig));
+  // summary 是其他闲置（不含汽车）的合计
+  document.getElementById('stat-count').textContent = s.count + ' 件';
+  document.getElementById('stat-price').textContent = money(s.total_price);
+  document.getElementById('stat-orig').textContent = '约 ' + money(Math.round(s.total_orig));
   var noteEl = document.getElementById('site-note');
   if (data.note) {
     noteEl.textContent = data.note;
@@ -61,7 +65,7 @@
 
   var cats = [];
   var catCount = {};
-  items.forEach(function (it) {
+  others.forEach(function (it) {
     if (!(it.cat in catCount)) {
       cats.push(it.cat);
       catCount[it.cat] = 0;
@@ -81,15 +85,16 @@
     chipsBox.appendChild(b);
   }
 
-  addChip('全部', items.length, '');
+  addChip('全部', others.length, '');
   cats.forEach(function (c) { addChip(c, catCount[c], c); });
 
   // ---------- 商品卡片 ----------
 
   var grid = document.getElementById('grid');
-  var cards = [];
+  var cards = []; // 只含其他闲置（参与筛选/排序）
 
-  items.forEach(function (item, idx) {
+  // 汽车卡片加 card--car：桌面左图右信息
+  function buildCard(item, eager, isCar) {
     var n = item.photos.length;
     var num = '#' + pad2(item.id);
 
@@ -97,7 +102,7 @@
       className: 'stage-img',
       src: photoSrc(item.photos[0]),
       alt: altText(item, 0),
-      loading: idx < 2 ? 'eager' : 'lazy',
+      loading: eager ? 'eager' : 'lazy',
       decoding: 'async'
     });
     var stageBtn = el('button', { type: 'button', className: 'stage-btn' }, [img]);
@@ -151,21 +156,21 @@
       facts.appendChild(el('dd', { text: item.usage }));
     }
 
-    var article = el('article', { className: 'card', id: 'item-' + item.id, 'data-cat': item.cat }, [
-      stage,
-      thumbs,
-      vthumbs,
-      el('p', { className: 'card-meta' }, [
-        el('a', { href: '#item-' + item.id, text: num }),
-        document.createTextNode(' · ' + item.cat)
-      ]),
-      el('h2', { className: 'card-title', text: item.name_zh }),
-      el('p', { className: 'card-price' }, [
-        el('span', { className: 'price-now', text: money(item.price) }),
-        el('span', { className: 'price-orig', text: '参考原价 ' + item.orig_display })
-      ]),
-      facts,
-      item.desc ? el('p', { className: 'card-desc', text: item.desc }) : null
+    var article = el('article', { className: isCar ? 'card card--car' : 'card', id: 'item-' + item.id, 'data-cat': item.cat }, [
+      el('div', { className: 'card-media' }, [stage, thumbs, vthumbs]),
+      el('div', { className: 'card-body' }, [
+        el('p', { className: 'card-meta' }, [
+          el('a', { href: '#item-' + item.id, text: num }),
+          document.createTextNode(' · ' + item.cat)
+        ]),
+        el('h3', { className: 'card-title', text: item.name_zh }),
+        el('p', { className: 'card-price' }, [
+          el('span', { className: 'price-now', text: money(item.price) }),
+          el('span', { className: 'price-orig', text: '参考原价 ' + item.orig_display })
+        ]),
+        facts,
+        item.desc ? el('p', { className: 'card-desc', text: item.desc }) : null
+      ])
     ]);
 
     var card = {
@@ -199,8 +204,19 @@
       b.addEventListener('click', function () { openLightbox(card, n + i, b); });
     });
 
+    return card;
+  }
+
+  var carList = document.getElementById('car-list');
+  cars.forEach(function (item) {
+    carList.appendChild(buildCard(item, true, true).el);
+  });
+  if (!cars.length) document.getElementById('car-section').hidden = true;
+
+  others.forEach(function (item, idx) {
+    var card = buildCard(item, idx < 2, false);
     cards.push(card);
-    grid.appendChild(article);
+    grid.appendChild(card.el);
   });
 
   // ---------- 筛选 ----------
@@ -246,7 +262,7 @@
   // 用控件当前值（浏览器回退时可能恢复为上次的选择）
   setSort(sortSelect.value);
 
-  // 锚点 #item-N：目标被筛选隐藏时先回到"全部"再定位
+  // 锚点 #item-N：目标被筛选隐藏时先回到"全部"再定位（汽车卡片不参与筛选，不会被隐藏）
   function revealHash() {
     var m = /^#item-(\d+)$/.exec(location.hash);
     if (!m) return;

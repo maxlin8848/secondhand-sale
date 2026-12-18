@@ -5,9 +5,9 @@ window.SALE_DATA = {
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 26,
-    "total_price": 56775,
-    "total_orig": 76662.39
+    "count": 25,
+    "total_price": 3775,
+    "total_orig": 8524.26
   },
   "note": "",
   "items": [

@@ -12,7 +12,23 @@
     <header class="wrap site-header">
       <h1 class="site-title" id="site-title">毕业出二手</h1>
       <p class="site-sub" id="site-sub"></p>
-      <p class="site-summary" id="site-summary"></p>
+      <section class="stats-box" aria-label="其他闲置合计（不含汽车）">
+        <dl class="stats">
+          <div class="stat">
+            <dt>其他闲置</dt>
+            <dd id="stat-count"></dd>
+          </div>
+          <div class="stat">
+            <dt>售价合计</dt>
+            <dd class="stat-price" id="stat-price"></dd>
+          </div>
+          <div class="stat">
+            <dt>参考原价合计</dt>
+            <dd id="stat-orig"></dd>
+          </div>
+        </dl>
+        <p class="stats-note">以上合计均不含汽车</p>
+      </section>
       <section class="contact" aria-label="微信联系">
         <a class="contact-qr" href="assets/wechat-qr.jpg" target="_blank" rel="noopener">
           <img src="assets/wechat-qr.jpg" alt="微信二维码，扫码添加 Max 为好友" width="724" height="1133" loading="eager" decoding="async">
@@ -26,16 +42,25 @@
     </header>
 
     <main class="wrap">
-      <div class="filter">
-        <nav class="chips" id="chips" aria-label="分类筛选"></nav>
-        <select class="sort" id="sort" aria-label="排序方式">
-          <option value="price-desc" selected>价格从高到低</option>
-          <option value="price-asc">价格从低到高</option>
-          <option value="id">编号顺序</option>
-        </select>
-      </div>
       <noscript><p class="noscript">请启用 JavaScript 以查看商品列表。</p></noscript>
-      <div class="grid" id="grid"></div>
+
+      <section class="section" id="car-section" aria-labelledby="car-heading">
+        <h2 class="section-title" id="car-heading">汽车</h2>
+        <div class="car-list" id="car-list"></div>
+      </section>
+
+      <section class="section" id="others-section" aria-labelledby="others-heading">
+        <h2 class="section-title" id="others-heading">其他闲置</h2>
+        <div class="filter">
+          <nav class="chips" id="chips" aria-label="分类筛选"></nav>
+          <select class="sort" id="sort" aria-label="排序方式">
+            <option value="price-desc" selected>价格从高到低</option>
+            <option value="price-asc">价格从低到高</option>
+            <option value="id">编号顺序</option>
+          </select>
+        </div>
+        <div class="grid" id="grid"></div>
+      </section>
     </main>
 
     <footer class="wrap site-footer">
