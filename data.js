@@ -153,7 +153,7 @@ window.SALE_DATA = {
       "orig_note": "2025 发售价",
       "condition": "无烧屏、无磕碰、无维修",
       "usage": "3,000+ 小时",
-      "desc": "4K 165Hz，游戏电影都适合",
+      "desc": "目前最强的 OLED 屏幕：采用双层串联 Tandem OLED 面板，激发亮度可达 4000 尼特；内置杜比全景声音箱和低音单元；4K 165Hz，游戏、电影都非常适合。",
       "photos": [
         "09-lg-g5.jpg"
       ],
