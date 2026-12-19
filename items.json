@@ -4,9 +4,9 @@
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 24,
-    "total_price": 3575,
-    "total_orig": 7924.27
+    "count": 23,
+    "total_price": 3375,
+    "total_orig": 7474.28
   },
   "note": "",
   "items": [
@@ -45,7 +45,8 @@
         "02-dyson-v8.jpg"
       ],
       "cat": "家电",
-      "orig_display": "$449.99"
+      "orig_display": "$449.99",
+      "sold": true
     },
     {
       "id": 3,
