@@ -6,7 +6,7 @@ window.SALE_DATA = {
   "updated": "2026-12-18",
   "summary": {
     "count": 23,
-    "total_price": 3375,
+    "total_price": 3395,
     "total_orig": 7474.28
   },
   "note": "",
@@ -101,7 +101,7 @@ window.SALE_DATA = {
       "id": 6,
       "name_zh": "WOB Rainy75 机械键盘（顶配冰晶背板）",
       "short": "WOB Rainy75 键盘",
-      "price": 30,
+      "price": 50,
       "orig": 159.99,
       "orig_note": "WOB 官网 Pro 顶配",
       "condition": "近全新，带原盒",
