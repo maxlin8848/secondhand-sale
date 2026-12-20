@@ -5,9 +5,9 @@ window.SALE_DATA = {
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 23,
-    "total_price": 3395,
-    "total_orig": 7474.28
+    "count": 22,
+    "total_price": 2895,
+    "total_orig": 6424.29
   },
   "note": "",
   "items": [
@@ -194,7 +194,8 @@ window.SALE_DATA = {
         "11-yoga-3.jpg"
       ],
       "cat": "电脑",
-      "orig_display": "$1,049.99"
+      "orig_display": "$1,049.99",
+      "sold": true
     },
     {
       "id": 12,
