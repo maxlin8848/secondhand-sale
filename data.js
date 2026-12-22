@@ -6,8 +6,8 @@ window.SALE_DATA = {
   "updated": "2026-12-18",
   "summary": {
     "count": 32,
-    "total_price": 3068,
-    "total_orig": 6462.28
+    "total_price": 3108,
+    "total_orig": 6672.27
   },
   "note": "",
   "items": [
@@ -615,9 +615,9 @@ window.SALE_DATA = {
       "id": 36,
       "name_zh": "70迈 70mai A810 4K 行车记录仪 + 后摄像头 + 停车监控线",
       "short": "70mai A810 行车记录仪",
-      "price": 60,
-      "orig": 0,
-      "orig_note": "",
+      "price": 100,
+      "orig": 209.99,
+      "orig_note": "Amazon A810S 页面：List Price $209.99，-10% 后 $189.99",
       "condition": "二手",
       "usage": "",
       "desc": "70迈 70mai A810 4K 智能行车记录仪，含后摄像头（RC12）与停车监控线；前摄 4K HDR，Sony STARVIS 2 IMX678 传感器，附电源线、支架等配件。",
@@ -625,7 +625,7 @@ window.SALE_DATA = {
         "36-70mai-1.jpg"
       ],
       "cat": "车载",
-      "orig_display": "未标"
+      "orig_display": "$209.99（现价 $189.99）"
     }
   ]
 };
