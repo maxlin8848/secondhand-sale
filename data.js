@@ -5,8 +5,8 @@ window.SALE_DATA = {
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 34,
-    "total_price": 3153,
+    "count": 35,
+    "total_price": 3193,
     "total_orig": 6672.27
   },
   "note": "",
@@ -658,6 +658,22 @@ window.SALE_DATA = {
         "38-ninjafooi-2.jpg"
       ],
       "cat": "厨房",
+      "orig_display": "未标"
+    },
+    {
+      "id": 39,
+      "name_zh": "小米智能摄像机 C700 家庭监控摄像头（云台版）",
+      "short": "小米智能摄像机 C700",
+      "price": 40,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "二手",
+      "usage": "",
+      "desc": "小米智能摄像机 C700 家庭监控摄像头，白色云台设计，支持米家 App 远程查看与云台控制。",
+      "photos": [
+        "39-xiaomicam-1.jpg"
+      ],
+      "cat": "家电",
       "orig_display": "未标"
     }
   ]
