@@ -5,8 +5,8 @@ window.SALE_DATA = {
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 27,
-    "total_price": 2980,
+    "count": 28,
+    "total_price": 2990,
     "total_orig": 6462.28
   },
   "note": "",
@@ -542,6 +542,22 @@ window.SALE_DATA = {
       "photos": [
         "31-kitchenset-1.jpg",
         "31-kitchenset-2.jpg"
+      ],
+      "cat": "厨房",
+      "orig_display": "未标"
+    },
+    {
+      "id": 32,
+      "name_zh": "陶瓷碗与钛碗碟（共 3 件）",
+      "short": "陶瓷碗 + 钛碗碟",
+      "price": 10,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "二手",
+      "usage": "",
+      "desc": "青花龙纹陶瓷碗 1 个，钛金属碗/碟 2 个（一大一小），共 3 件打包。",
+      "photos": [
+        "32-ceramictitan-1.jpg"
       ],
       "cat": "厨房",
       "orig_display": "未标"
