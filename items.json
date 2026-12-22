@@ -4,8 +4,8 @@
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 32,
-    "total_price": 3108,
+    "count": 33,
+    "total_price": 3113,
     "total_orig": 6672.27
   },
   "note": "",
@@ -625,6 +625,22 @@
       ],
       "cat": "车载",
       "orig_display": "$209.99（现价 $189.99）"
+    },
+    {
+      "id": 37,
+      "name_zh": "宜家小号带盖垃圾桶",
+      "short": "宜家小垃圾桶",
+      "price": 5,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "二手",
+      "usage": "",
+      "desc": "宜家小号垃圾桶，深灰/黑色拉丝金属质感，翻盖式带盖设计，适合卫生间或桌边使用。",
+      "photos": [
+        "37-ikeabin-1.jpg"
+      ],
+      "cat": "家具",
+      "orig_display": "未标"
     }
   ]
 }
