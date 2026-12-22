@@ -6,7 +6,7 @@ window.SALE_DATA = {
   "updated": "2026-12-18",
   "summary": {
     "count": 27,
-    "total_price": 2960,
+    "total_price": 2980,
     "total_orig": 6462.28
   },
   "note": "",
@@ -469,7 +469,7 @@ window.SALE_DATA = {
       "id": 27,
       "name_zh": "史坦米加 STEADYMAKER POCKET SUB2 车拍减震臂",
       "short": "STEADYMAKER POCKET SUB2 减震臂",
-      "price": 20,
+      "price": 40,
       "orig": 0,
       "orig_note": "",
       "condition": "全新",
