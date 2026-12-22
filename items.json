@@ -5,7 +5,7 @@
   "updated": "2026-12-18",
   "summary": {
     "count": 37,
-    "total_price": 3238,
+    "total_price": 3248,
     "total_orig": 6672.27
   },
   "note": "",
@@ -436,7 +436,7 @@
       "id": 25,
       "name_zh": "2.8m 加粗加厚灯架（折叠 94cm）",
       "short": "2.8m 灯架",
-      "price": 10,
+      "price": 20,
       "orig": 0,
       "orig_display": "未标",
       "orig_note": "原价未提供",
