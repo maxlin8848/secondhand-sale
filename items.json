@@ -4,8 +4,8 @@
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 30,
-    "total_price": 2998,
+    "count": 31,
+    "total_price": 3008,
     "total_orig": 6462.28
   },
   "note": "",
@@ -591,6 +591,23 @@
         "34-yeelightbulb-1.jpg"
       ],
       "cat": "家电",
+      "orig_display": "未标"
+    },
+    {
+      "id": 35,
+      "name_zh": "MagSafe 手机伸缩拍摄支架（含蓝牙遥控器）",
+      "short": "MagSafe 伸缩拍摄支架",
+      "price": 10,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "二手",
+      "usage": "",
+      "desc": "白色 MagSafe 磁吸手机伸缩支架，可折叠收纳，也可展开为落地三脚架；附蓝牙遥控器。",
+      "photos": [
+        "35-magsafestand-1.jpg",
+        "35-magsafestand-2.jpg"
+      ],
+      "cat": "摄影",
       "orig_display": "未标"
     }
   ]
