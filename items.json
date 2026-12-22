@@ -4,8 +4,8 @@
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 24,
-    "total_price": 2930,
+    "count": 26,
+    "total_price": 2950,
     "total_orig": 6462.28
   },
   "note": "",
@@ -495,6 +495,38 @@
       ],
       "cat": "家具",
       "orig_display": "$37.99"
+    },
+    {
+      "id": 29,
+      "name_zh": "不锈钢保鲜盒 4 个（带密封盖）",
+      "short": "不锈钢保鲜盒 4 个",
+      "price": 10,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "二手",
+      "usage": "",
+      "desc": "不锈钢保鲜盒 4 个，带黑色密封盖与排气塞，适合备餐、冷藏与冷冻。",
+      "photos": [
+        "29-foodcontainers-1.jpg"
+      ],
+      "cat": "厨房",
+      "orig_display": "未标"
+    },
+    {
+      "id": 30,
+      "name_zh": "AROMA 一人份小型电饭煲",
+      "short": "AROMA 一人份电饭煲",
+      "price": 10,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "二手",
+      "usage": "",
+      "desc": "AROMA 小型电饭煲，适合一人份；支持白米、糙米、蒸煮、保温与延时预约。",
+      "photos": [
+        "30-ricecooker-1.jpg"
+      ],
+      "cat": "厨房",
+      "orig_display": "未标"
     }
   ]
 }
