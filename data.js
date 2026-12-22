@@ -5,8 +5,8 @@ window.SALE_DATA = {
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 31,
-    "total_price": 3008,
+    "count": 32,
+    "total_price": 3068,
     "total_orig": 6462.28
   },
   "note": "",
@@ -609,6 +609,22 @@ window.SALE_DATA = {
         "35-magsafestand-2.jpg"
       ],
       "cat": "摄影",
+      "orig_display": "未标"
+    },
+    {
+      "id": 36,
+      "name_zh": "70迈 70mai A810 4K 行车记录仪 + 后摄像头 + 停车监控线",
+      "short": "70mai A810 行车记录仪",
+      "price": 60,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "二手",
+      "usage": "",
+      "desc": "70迈 70mai A810 4K 智能行车记录仪，含后摄像头（RC12）与停车监控线；前摄 4K HDR，Sony STARVIS 2 IMX678 传感器，附电源线、支架等配件。",
+      "photos": [
+        "36-70mai-1.jpg"
+      ],
+      "cat": "车载",
       "orig_display": "未标"
     }
   ]
