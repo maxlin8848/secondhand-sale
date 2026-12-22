@@ -467,14 +467,14 @@ window.SALE_DATA = {
     },
     {
       "id": 27,
-      "name_zh": "史坦米加 STEADYMAKER POCKET SUB2 车拍减震臂",
-      "short": "STEADYMAKER POCKET SUB2 减震臂",
+      "name_zh": "大疆 Pocket 车拍支架（史坦米加 STEADYMAKER POCKET SUB2）",
+      "short": "大疆 Pocket 车拍支架",
       "price": 40,
       "orig": 0,
       "orig_note": "",
       "condition": "全新",
       "usage": "",
-      "desc": "史坦米加 STEADYMAKER POCKET SUB2 车拍减震臂，全新未使用，盒装；含吸盘底座与减震臂组件。",
+      "desc": "史坦米加 STEADYMAKER POCKET SUB2 车拍减震臂（大疆 Pocket 车拍支架），全新未使用，盒装；含吸盘底座与减震臂组件。",
       "photos": [
         "27-shockarm-1.jpg"
       ],
