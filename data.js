@@ -645,17 +645,16 @@ window.SALE_DATA = {
     },
     {
       "id": 38,
-      "name_zh": "Ninja Foodi 10 合 1 电压力锅 + 空气炸锅（6.5 Quart，带烤架）",
+      "name_zh": "Ninja Foodi 10 合 1 电压力锅 + 空气炸锅（8.5 Quart，带烤架）",
       "short": "Ninja Foodi 压力锅 + 空气炸锅",
       "price": 40,
       "orig": 0,
       "orig_note": "",
       "condition": "二手",
       "usage": "",
-      "desc": "Ninja OS301/FD305CO Foodi 10 合 1 电压力锅与空气炸锅，6.5 Quart 不锈钢机身，附嵌套烤架（Nesting Broil Rack）；支持压力烹饪、蒸、慢炖、煎炒、空气炸、烘烤、炙烤、脱水、低温慢煮、酸奶等模式，TenderCrisp 技术可在压力烹饪后直接空气炸。",
+      "desc": "Ninja Foodi 10 合 1 电压力锅与空气炸锅，8.5 Quart 不锈钢机身，附嵌套烤架（Nesting Broil Rack）；支持压力烹饪、蒸、慢炖、煎炒、空气炸、烘烤、炙烤、脱水、低温慢煮、酸奶等模式，TenderCrisp 技术可在压力烹饪后直接空气炸。",
       "photos": [
-        "38-ninjafooi-1.jpg",
-        "38-ninjafooi-2.jpg"
+        "38-ninjafooi-1.jpg"
       ],
       "cat": "厨房",
       "orig_display": "未标"
