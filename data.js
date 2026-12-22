@@ -5,9 +5,9 @@ window.SALE_DATA = {
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 22,
-    "total_price": 2895,
-    "total_orig": 6424.29
+    "count": 24,
+    "total_price": 2930,
+    "total_orig": 6462.28
   },
   "note": "",
   "items": [
@@ -464,6 +464,38 @@ window.SALE_DATA = {
         "26-softbox2-1.jpg"
       ],
       "cat": "摄影"
+    },
+    {
+      "id": 27,
+      "name_zh": "史坦米加 STEADYMAKER POCKET SUB2 车拍减震臂",
+      "short": "STEADYMAKER POCKET SUB2 减震臂",
+      "price": 20,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "全新",
+      "usage": "",
+      "desc": "史坦米加 STEADYMAKER POCKET SUB2 车拍减震臂，全新未使用，盒装；含吸盘底座与减震臂组件。",
+      "photos": [
+        "27-shockarm-1.jpg"
+      ],
+      "cat": "摄影",
+      "orig_display": "未标"
+    },
+    {
+      "id": 28,
+      "name_zh": "AUGMIRR 82\" 不锈钢伸缩晾衣架（室内/户外）",
+      "short": "AUGMIRR 晾衣架",
+      "price": 15,
+      "orig": 37.99,
+      "orig_note": "Amazon 页面价（-24%，标价约 $49.99）",
+      "condition": "二手",
+      "usage": "",
+      "desc": "AUGMIRR 82 英寸不锈钢晾衣架，长度可调，适用于室内、户外及阳台，带防风挂钩（002）。",
+      "photos": [
+        "28-dryingrack-1.jpg"
+      ],
+      "cat": "家具",
+      "orig_display": "$37.99"
     }
   ]
 };
