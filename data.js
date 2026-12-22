@@ -661,14 +661,14 @@ window.SALE_DATA = {
     },
     {
       "id": 39,
-      "name_zh": "小米智能摄像机 C700 家庭监控摄像头（云台版）",
-      "short": "小米智能摄像机 C700",
+      "name_zh": "小米家庭监控 C700（云台版）",
+      "short": "小米家庭监控 C700",
       "price": 40,
       "orig": 0,
       "orig_note": "",
       "condition": "二手",
       "usage": "",
-      "desc": "小米智能摄像机 C700 家庭监控摄像头，白色云台设计，支持米家 App 远程查看与云台控制。",
+      "desc": "小米家庭监控 C700，白色云台设计，支持米家 App 远程查看与云台控制。",
       "photos": [
         "39-xiaomicam-1.jpg"
       ],
