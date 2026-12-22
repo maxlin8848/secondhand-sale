@@ -4,8 +4,8 @@
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 29,
-    "total_price": 2993,
+    "count": 30,
+    "total_price": 2998,
     "total_orig": 6462.28
   },
   "note": "",
@@ -575,6 +575,22 @@
         "33-gluegun-1.jpg"
       ],
       "cat": "工具",
+      "orig_display": "未标"
+    },
+    {
+      "id": 34,
+      "name_zh": "Yeelight 米家智能 LED 钨丝灯泡（可联网语音控制）",
+      "short": "米家智能钨丝灯泡",
+      "price": 5,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "二手",
+      "usage": "",
+      "desc": "Yeelight 智能 LED 钨丝灯泡，可联网并通过语音助手控制，亮度可调，无需网关（No Hub Required）；支持 Google Assistant、Apple HomeKit、SmartThings。",
+      "photos": [
+        "34-yeelightbulb-1.jpg"
+      ],
+      "cat": "家电",
       "orig_display": "未标"
     }
   ]
