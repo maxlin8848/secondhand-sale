@@ -4,8 +4,8 @@
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 26,
-    "total_price": 2950,
+    "count": 27,
+    "total_price": 2960,
     "total_orig": 6462.28
   },
   "note": "",
@@ -524,6 +524,22 @@
       "desc": "AROMA 小型电饭煲，适合一人份；支持白米、糙米、蒸煮、保温与延时预约。",
       "photos": [
         "30-ricecooker-1.jpg"
+      ],
+      "cat": "厨房",
+      "orig_display": "未标"
+    },
+    {
+      "id": 31,
+      "name_zh": "厨具套装（刀具、锅铲勺具、刨丝器等）",
+      "short": "厨具套装",
+      "price": 10,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "二手",
+      "usage": "",
+      "desc": "厨房用品一套打包：多把刀具（主厨刀、三德刀、锯齿刀等）、不锈钢锅铲/汤勺/漏勺、绿色多功能刨丝器、削皮刀、冰淇淋勺、筷子、木质锅铲等。",
+      "photos": [
+        "31-kitchenset-1.jpg"
       ],
       "cat": "厨房",
       "orig_display": "未标"
