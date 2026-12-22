@@ -5,8 +5,8 @@ window.SALE_DATA = {
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 28,
-    "total_price": 2990,
+    "count": 29,
+    "total_price": 2993,
     "total_orig": 6462.28
   },
   "note": "",
@@ -560,6 +560,22 @@ window.SALE_DATA = {
         "32-ceramictitan-1.jpg"
       ],
       "cat": "厨房",
+      "orig_display": "未标"
+    },
+    {
+      "id": 33,
+      "name_zh": "迷你热熔胶枪（含胶棒）",
+      "short": "热熔胶枪",
+      "price": 3,
+      "orig": 0,
+      "orig_note": "",
+      "condition": "二手",
+      "usage": "",
+      "desc": "迷你热熔胶枪，蓝色机身，带多根透明热熔胶棒，纸盒装。",
+      "photos": [
+        "33-gluegun-1.jpg"
+      ],
+      "cat": "工具",
       "orig_display": "未标"
     }
   ]
