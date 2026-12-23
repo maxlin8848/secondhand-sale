@@ -4,9 +4,9 @@
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 37,
-    "total_price": 3248,
-    "total_orig": 6672.27
+    "count": 31,
+    "total_price": 3093,
+    "total_orig": 6323.29
   },
   "note": "",
   "items": [
@@ -62,7 +62,8 @@
         "03-microwave.jpg"
       ],
       "cat": "家电",
-      "orig_display": "$169.00"
+      "orig_display": "$169.00",
+      "sold": true
     },
     {
       "id": 4,
@@ -78,7 +79,8 @@
         "04-cold-brew.jpg"
       ],
       "cat": "厨房",
-      "orig_display": "$19.99"
+      "orig_display": "$19.99",
+      "sold": true
     },
     {
       "id": 5,
@@ -111,7 +113,8 @@
         "06-keyboard-2.jpg"
       ],
       "cat": "外设",
-      "orig_display": "$159.99"
+      "orig_display": "$159.99",
+      "sold": true
     },
     {
       "id": 7,
@@ -446,7 +449,8 @@
       "photos": [
         "25-lightstand-1.jpg"
       ],
-      "cat": "摄影"
+      "cat": "摄影",
+      "sold": true
     },
     {
       "id": 26,
@@ -478,7 +482,8 @@
         "27-shockarm-1.jpg"
       ],
       "cat": "摄影",
-      "orig_display": "未标"
+      "orig_display": "未标",
+      "sold": true
     },
     {
       "id": 28,
@@ -526,7 +531,8 @@
         "30-ricecooker-1.jpg"
       ],
       "cat": "厨房",
-      "orig_display": "未标"
+      "orig_display": "未标",
+      "sold": true
     },
     {
       "id": 31,
