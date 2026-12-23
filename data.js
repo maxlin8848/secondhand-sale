@@ -5,9 +5,9 @@ window.SALE_DATA = {
   "pickup": "仅限自提",
   "updated": "2026-12-18",
   "summary": {
-    "count": 31,
-    "total_price": 3093,
-    "total_orig": 6323.29
+    "count": 30,
+    "total_price": 2993,
+    "total_orig": 6074.29
   },
   "note": "",
   "items": [
@@ -179,7 +179,8 @@ window.SALE_DATA = {
         "10-mic.jpg"
       ],
       "cat": "音频",
-      "orig_display": "$249.00"
+      "orig_display": "$249.00",
+      "sold": true
     },
     {
       "id": 11,
